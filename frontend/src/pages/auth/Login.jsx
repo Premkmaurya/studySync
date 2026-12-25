@@ -12,7 +12,7 @@ import Input from "../../components/design-system/Input";
 import Card from "../../components/design-system/Card";
 import Pill from "../../components/design-system/Pill";
 
-const GOOGLE_AUTH_URL = `${import.meta.env.API_URL || "https://studysync-zgwh.onrender.com/api"}/auth/google`;
+const GOOGLE_AUTH_URL = `${import.meta.env.API_URL || "https://studysync-grh1.onrender.com/api"}/auth/google`;
 
 const Login = () => {
   const navigate = useNavigate();

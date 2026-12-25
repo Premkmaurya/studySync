@@ -1,7 +1,7 @@
 import axios from 'axios';
 import { dispatchToast } from '../utils/toastDispatcher';
 
-const API_URL = import.meta.env.VITE_API_URL || 'https://studysync-zgwh.onrender.com/api';
+const API_URL = import.meta.env.VITE_API_URL || 'https://studysync-grh1.onrender.com/api';
 
 const apiClient = axios.create({
   baseURL: API_URL,
