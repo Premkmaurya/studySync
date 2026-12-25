@@ -8,7 +8,7 @@ const getSocketUrl = () => {
   if (import.meta.env.VITE_API_URL) {
     return import.meta.env.VITE_API_URL.replace(/\/api\/?$/, "");
   }
-  return "https://studysync-zgwh.onrender.com";
+  return "https://studysync-grh1.onrender.com";
 };
 
 export const getSocket = () => {

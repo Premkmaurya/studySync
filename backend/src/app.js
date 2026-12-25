@@ -35,7 +35,7 @@ passport.use(
     {
       clientID: config.GOOGLE_CLIENT_ID,
       clientSecret: config.GOOGLE_CLIENT_SECRET,
-      callbackURL: "https://studysync-zgwh.onrender.com/api/auth/google/callback",
+      callbackURL: "https://studysync-grh1.onrender.com/api/auth/google/callback",
     },
     (accessToken, refreshToken, profile, done) => {
       return done(null, profile);
